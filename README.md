@@ -35,7 +35,19 @@ Key pairs are used for secure SSH authentication to EC2 instances.
 IAM is used to manage users, roles, and permissions in AWS.  
 
 ---
+## Terraform Concepts :
 
+Terraform is an Infrastructure as Code (IaC) tool that allows automation of cloud infrastructure provisioning. Instead of creating resources manually, infrastructure can be defined using configuration files and deployed automatically.
+
+Terraform supports a multi-cloud environment, which means it can be used to create and manage resources across different cloud providers such as AWS, Azure, and Google Cloud Platform (GCP).
+
+Terraform is developed by HashiCorp. Terraform configuration files use the .tf file extension and are written in HCL (HashiCorp Configuration Language), which is easy to read and maintain.
+
+Using Terraform, cloud resources such as EC2 instances, S3 buckets, and networking components can be created and managed on AWS. Terraform communicates with cloud provider APIs to provision and manage these resources.
+
+To use Terraform with AWS, AWS CLI must be configured with valid access credentials. This requires creating an IAM user and generating access keys with the required permissions (for example, administrator access for learning and testing purposes).
+
+Terraform also supports the use of variables. Variables help make the configuration dynamic and reusable. It is considered a best practice to use variables so that the same code can be reused across different environments without hardcoding values.
 # Part 1: Manual EC2 Instance Creation  
 
 ## Step 1: Login to AWS Console  
